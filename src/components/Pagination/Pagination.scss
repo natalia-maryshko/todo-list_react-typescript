@@ -1,0 +1,60 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+
+  &__list {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    overflow: hidden;
+  }
+
+
+  &__button {
+    display: block;
+    height: 32px;
+    width: 32px;
+    text-decoration: none;
+    border: 1px solid rgb(190, 188, 188);
+    color: #000;
+
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 32px;
+    cursor: pointer;
+
+    &:hover {
+      border-color: #43a047;
+    }
+
+    &--active {
+      background-color: #66bb6a;
+      color: #fff;
+    }
+
+    &--prev {
+      background-image: url(../../img/ButtonLeft.svg);
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    &--next {
+      background-image: url(../../img/ButtonRight.svg);
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    &--disabled {
+      border-color: rgb(222, 221, 221);
+      cursor: auto;
+
+      &:hover {
+        border-color:rgb(221, 220, 220);
+      }
+    }
+  }
+}

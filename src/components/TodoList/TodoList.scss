@@ -1,0 +1,173 @@
+@import "../../styles/mixins.scss";
+
+.todo {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #eef6ee;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  font-family: "Inter", sans-serif;
+  max-width: 95%;
+  margin: 20px auto;
+  padding: 16px;
+
+  @include on-tablet {
+    max-width: 90%;
+    padding: 28px;
+  }
+
+  @include on-desktop {
+    max-width: 1000px;
+    padding: 40px;
+  }
+
+  &__table {
+    width: 100%;
+    border-radius: 16px;
+    font-size: 14px;
+    overflow-x: auto;
+
+    @include on-tablet {
+      font-size: 15px;
+    }
+
+    @include on-desktop {
+      font-size: 16px;
+    }
+  }
+
+  &__input {
+    flex: 1;
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+    outline: none;
+    width: 90%;
+    font-size: 14px;
+    padding: 8px;
+
+    @include on-tablet {
+      font-size: 15px;
+      padding: 10px;
+    }
+
+    @include on-desktop {
+      font-size: 17px;
+      padding: 12px;
+    }
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+  }
+
+  &__icon-done,
+  &__icon-done--not,
+  &__icon-close,
+  &__icon-edit {
+    height: 16px;
+    width: 16px;
+    display: block;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+    @include on-tablet {
+      height: 20px;
+      width: 20px;
+    }
+
+    @include on-desktop {
+      height: 22px;
+      width: 22px;
+    }
+  }
+
+  &__icon-done {
+    background-image: url("../../img/check.png");
+  }
+
+  &__icon-done--not {
+    background-image: url("../../img/check.png");
+    opacity: 10%;
+  }
+
+  &__icon-close {
+    background-image: url("../../img/close.png");
+  }
+
+  &__icon-edit {
+    background-image: url("../../img/pen.png");
+  }
+
+  &__button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+  }
+
+  &__button-save {
+    background-color: #66bb6a;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+
+    @include on-tablet {
+      font-size: 15px;
+      padding: 10px 20px;
+      width: auto;
+    }
+
+    @include on-desktop {
+      font-size: 17px;
+      padding: 12px 24px;
+    }
+
+    &:hover {
+      background-color: #43a047;
+    }
+  }
+
+  &__thead {
+    background-color: #66bb6a;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  &__table-row {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #b4e2b6;
+
+    @include on-tablet {
+      padding: 12px 16px;
+    }
+  }
+
+  &__item:hover {
+    background-color: #f4f7f2;
+  }
+
+  &__completed {
+    color: #2e7d32;
+    font-style: italic;
+  }
+
+  &__not-completed {
+    color: #f13f1b;
+    font-weight: 500;
+  }
+}
