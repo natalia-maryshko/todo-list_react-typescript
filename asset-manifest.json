@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/todo-list_react-typescript/static/css/main.04133137.css",
+    "main.js": "/todo-list_react-typescript/static/js/main.084497bc.js",
+    "static/js/453.fccf2df6.chunk.js": "/todo-list_react-typescript/static/js/453.fccf2df6.chunk.js",
+    "index.html": "/todo-list_react-typescript/index.html",
+    "static/media/ButtonRight.svg": "/todo-list_react-typescript/static/media/ButtonRight.4756c06469be134ab092.svg",
+    "static/media/ButtonLeft.svg": "/todo-list_react-typescript/static/media/ButtonLeft.c0d01b22c02136a3c700.svg",
+    "main.04133137.css.map": "/todo-list_react-typescript/static/css/main.04133137.css.map",
+    "main.084497bc.js.map": "/todo-list_react-typescript/static/js/main.084497bc.js.map",
+    "453.fccf2df6.chunk.js.map": "/todo-list_react-typescript/static/js/453.fccf2df6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.04133137.css",
+    "static/js/main.084497bc.js"
+  ]
+}
